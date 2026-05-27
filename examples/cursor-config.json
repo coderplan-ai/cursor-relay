@@ -1,0 +1,34 @@
+{
+  "// 说明": "Cursor IDE 第三方 API 配置参考",
+  "// 使用方法": "在 Cursor Settings → Models 中手动填入以下信息",
+  "provider": "openai-compatible",
+  "baseUrl": "https://api.coderplan.ai/v1",
+  "apiKey": "sk-你的密钥",
+  "recommendedModels": [
+    {
+      "id": "claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "useCase": "日常编程，速度快"
+    },
+    {
+      "id": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "useCase": "复杂重构，推理强"
+    },
+    {
+      "id": "gpt-5.4",
+      "name": "GPT-5.4",
+      "useCase": "通用编程"
+    },
+    {
+      "id": "gpt-5.5",
+      "name": "GPT-5.5",
+      "useCase": "最新旗舰"
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "name": "Gemini 2.5 Pro",
+      "useCase": "长上下文任务"
+    }
+  ]
+}
